@@ -5,7 +5,7 @@
     <img alt="FG TELECOM LTDA" src="img/logo.png" width="300px">
   </picture>
 </p>
-<h3 align="center">BOT DE MONITORAMENTO NO TELEGRAM</h3>
+<h3 align="center">BOT DE MONITORAMENTO NO TELEGRAM E WHATSAPP</h3>
 <p align="center">
   Qualquer duvida basta entrar em contato através de uma de nossas redes sociais 
 </p>
@@ -50,6 +50,19 @@ ABAIXO ESTA OS SCRIPTS DE MONITORAMENTO ATRAVÉS DO (Netwatch) NO MIKROTIK
 ```
 /tool fetch output=none url="https://api.telegram.org/botTOKEN_BOT/sendMessage?chat_id=ID_GRUPO&text=%F0%9F%9F%A2-%F0%9F%9F%A2-%F0%9F%9F%A2-%F0%9F%9F%A2-%F0%9F%9F%A2%0A%0ANOME DO EQUIPAMENTO:%0ANOME DA TORRE%0A%0AIP:+IP DA TORRE MONITORADA%0A%0AStatus:+Online"
 ```
+
+CODIGOS PARA ENVIAR PARA O WHATSAPP ATRAVES DO BOT GRATUITO CALL ME BOT 
+
+## EQUIPAMENTO OFFLINE:
+```
+/tool fetch output=none url="https://api.callmebot.com/whatsapp.php?phone=NUMRO DE CONTATOapikey=API CALL ME BOT&text=%F0%9F%94%B4-%F0%9F%94%B4-%F0%9F%94%B4-%F0%9F%94%B4-%F0%9F%94%B4%0A%0ANOME DO EQUIPAMENTO:%0ANOME DA TORRE%0A%0AIP:+IP DA TORRE MONITORADA%0A%0AStatus:+Offline"
+```
+
+## EQUIPAMENTO ONLINE:
+```
+/tool fetch output=none url="https://api.callmebot.com/whatsapp.php?phone=NUMRO DE CONTATO&apikey=API CALL ME BOT&text=%F0%9F%9F%A2-%F0%9F%9F%A2-%F0%9F%9F%A2-%F0%9F%9F%A2-%F0%9F%9F%A2%0A%0ANOME DO EQUIPAMENTO:%0ANOME DA TORRE%0A%0AIP:+IP DA TORRE MONITORADA%0A%0AStatus:+Online"
+```
+
 
 <hr/>
 
